@@ -155,8 +155,7 @@ public class IRCTCAPP {
         }
         else{
             System.out.println("Your Tickets");
-            for(Ticket ticket:ticketByUser){
-                System.out.println(ticket);
+            for(Ticket ticket:ticketByUser){System.out.println(ticket);
             }
         }
     }
